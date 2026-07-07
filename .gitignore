@@ -1,0 +1,23 @@
+# Secrets / auth — NEVER commit
+.credentials.json
+.claude.json
+*.local.json
+
+# Machine state / caches / history
+history.jsonl
+.caveman-active
+.last-cleanup
+.last-update-result.json
+backups/
+cache/
+downloads/
+file-history/
+ide/
+paste-cache/
+plans/
+projects/
+session-env/
+sessions/
+shell-snapshots/
+tasks/
+plugins/
